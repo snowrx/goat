@@ -12,7 +12,7 @@ import (
 )
 
 const LISTEN_PORT string = ":40960"
-const CONN_LIFETIME time.Duration = 4 * time.Hour
+const CONN_LIFETIME time.Duration = 12 * time.Hour
 const TFO_SIZE int = 1 << 15
 const TFO_WAIT_MS int = 4
 
